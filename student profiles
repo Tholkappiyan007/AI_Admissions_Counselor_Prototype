@@ -1,0 +1,20 @@
+student_profile = {
+    "interests": ["artificial intelligence", "machine learning", "deep learning", "computer vision"],
+    "languages_spoken": ["english"],
+    "budget_eur": 12000,
+    "location_pref": ["zurich", "amsterdam", "munich"]
+}
+
+student_profile = {
+    "interests": ["business analytics", "data science", "project management", "technology management"],
+    "languages_spoken": ["english"],
+    "budget_eur": 10000,
+    "location_pref": ["berlin", "copenhagen", "stockholm"]
+}
+
+student_profile = {
+    "interests": ["software engineering", "programming", "cybersecurity"],
+    "languages_spoken": ["english"],
+    "budget_eur": 4000,
+    "location_pref": ["berlin", "budapest", "lisbon"]
+}
